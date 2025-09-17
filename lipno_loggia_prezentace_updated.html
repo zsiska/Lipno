@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+
+<html lang="cs">
+<head>
+<meta charset="utf-8"/>
+<title>Apartmánový dům Lipno Loggia</title>
+<style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        .container {
+            padding: 20px;
+            max-width: 1000px;
+            margin: auto;
+            background-color: white;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 20px auto;
+        }
+        h2 {
+            color: #2c3e50;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+        input, textarea {
+            margin-bottom: 10px;
+            padding: 10px;
+            font-size: 16px;
+        }
+        button {
+            padding: 10px;
+            background-color: #2c3e50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        @media print {
+            header, form {
+                display: none;
+            }
+            body {
+                background-color: white;
+            }
+            .container {
+                box-shadow: none;
+            }
+        }
+    </style>
+<style>
+@media print {
+    nav, form#contact-form, form#reservation-form, button { display: none; }
+}
+@media screen and (max-width: 600px) {
+    body { font-size: 16px; padding: 10px; }
+    form { width: 100%; }
+}
+</style></head>
+<body>
+<header>
+<h1>Apartmánový dům Lipno Loggia</h1>
+<p>Investiční příležitost v srdci Šumavy</p>
+</header>
+<div class="container">
+<h2>Úvod</h2>
+<p>Projekt výstavby moderního apartmánového domu na pozemku č. 8 v lokalitě Lipno Loggia nabízí atraktivní investiční příležitost v turisticky vyhledávané oblasti.</p>
+<h2>Vizualizace</h2>
+<img alt="Vizualizace apartmánového domu" src="RandomFileName_25961041-9ea4-4f3c-9de7-068be901c33b.png"/>
+<h2>Investiční prezentace</h2>
+<ul>
+<li><strong>Celkové náklady:</strong> 24 200 000 Kč</li>
+<li><strong>Roční výnos z pronájmu:</strong> 5 475 000 Kč</li>
+<li><strong>Roční provozní náklady:</strong> 600 000 Kč</li>
+<li><strong>Roční čistý zisk:</strong> 4 875 000 Kč</li>
+<li><strong>Návratnost investice:</strong> 5 let</li>
+</ul>
+<h2>Marketingový plán</h2>
+<p>Webová prezentace, sociální sítě, PPC kampaně, SEO optimalizace, PR články, spolupráce s influencery a místními podniky. Cílem je rychlé naplnění kapacity a dosažení ziskového cashflow do 6 měsíců.</p>
+<h2>Kontaktní formulář</h2>
+<form>
+<input name="name" placeholder="Vaše jméno" required="" type="text"/>
+<input name="email" placeholder="Váš e-mail" required="" type="email"/>
+<textarea name="message" placeholder="Vaše zpráva" required="" rows="5"></textarea>
+<button type="submit">Odeslat</button>
+</form>
+</div>
+<section id="reservation" style="padding: 20px; border-top: 2px solid #ccc;"><h2>Rezervace</h2><form action="mailto:rezervace@lipno-loggia.cz" enctype="text/plain" id="reservation-form" method="POST" style="display: flex; flex-direction: column; max-width: 500px; gap: 10px;"><label for="name">Jméno</label><input id="name" name="name" required="True" type="text"/><label for="email">E-mail</label><input id="email" name="email" required="True" type="email"/><label for="arrival">Datum příjezdu</label><input id="arrival" name="arrival" required="True" type="date"/><label for="departure">Datum odjezdu</label><input id="departure" name="departure" required="True" type="date"/><label for="guests">Počet osob</label><input id="guests" name="guests" required="True" type="number"/><label for="note">Poznámka</label><input id="note" name="note" required="True" type="text"/><button type="submit">Odeslat rezervaci</button></form></section></body>
+</html>
